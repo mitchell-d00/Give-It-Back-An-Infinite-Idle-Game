@@ -2,6 +2,8 @@
 
 # Give It Back
 
+**[Play in your browser](https://mitchell-d00.github.io/Give-It-Back-An-Infinite-Idle-Game/)**
+
 An endless idle game in a single HTML file. A villain steals something small and
 silly that matters a great deal to you. You set off to get it back. You never
 will, but your party keeps trying while you are away.
@@ -9,10 +11,6 @@ will, but your party keeps trying while you are away.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 The game saves in the browser every few seconds. When you come back it runs the
 time you were away, up to 8 hours, and tells you what happened.
